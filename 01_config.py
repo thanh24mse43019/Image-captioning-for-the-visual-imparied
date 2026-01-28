@@ -1,0 +1,98 @@
+MODEL_YOLO_PATH = "yolo11s.pt"
+MODEL_CAPTION_NAME = "nlpconnect/vit-gpt2-image-captioning"
+
+COCO_CLASSES = {
+    0: "Người",
+    1: "Xe đạp",
+    2: "Ô tô",
+    3: "Xe máy",
+    4: "Máy bay",
+    5: "Xe buýt",
+    6: "Tàu hỏa",
+    7: "Xe tải",
+    8: "Thuyền",
+    9: "Đèn giao thông",
+    10: "Vòi cứu hỏa",
+    11: "Biển dừng",
+    12: "Đồng hồ đỗ xe",
+    13: "Ghế dài",
+    14: "Chim",
+    15: "Mèo",
+    16: "Chó",
+    17: "Ngựa",
+    18: "Cừu",
+    19: "Bò",
+    20: "Voi",
+    21: "Gấu",
+    22: "Ngựa vằn",
+    23: "Hươu cao cổ",
+    24: "Ba lô",
+    25: "Ô dù",
+    26: "Túi xách",
+    27: "Cà vạt",
+    28: "Vali",
+    29: "Đĩa bay",
+    30: "Ván trượt",
+    31: "Ván trượt tuyết",
+    32: "Bóng thể thao",
+    33: "Diều",
+    34: "Gậy bóng chày",
+    35: "Găng tay bóng chày",
+    36: "Ván trượt",
+    37: "Ván lướt sóng",
+    38: "Vợt tennis",
+    39: "Chai",
+    40: "Ly rượu",
+    41: "Cốc",
+    42: "Nĩa",
+    43: "Dao",
+    44: "Thìa",
+    45: "Bát",
+    46: "Chuối",
+    47: "Táo",
+    48: "Bánh sandwich",
+    49: "Cam",
+    50: "Bông cải xanh",
+    51: "Cà rốt",
+    52: "Xúc xích",
+    53: "Pizza",
+    54: "Bánh donut",
+    55: "Bánh ngọt",
+    56: "Ghế",
+    57: "Sofa",
+    58: "Chậu cây",
+    59: "Giường",
+    60: "Bàn ăn",
+    61: "Bồn cầu",
+    62: "TV",
+    63: "Laptop",
+    64: "Chuột máy tính",
+    65: "Điều khiển",
+    66: "Bàn phím",
+    67: "Điện thoại",
+    68: "Lò vi sóng",
+    69: "Lò nướng",
+    70: "Máy nướng bánh",
+    71: "Bồn rửa",
+    72: "Tủ lạnh",
+    73: "Sách",
+    74: "Đồng hồ",
+    75: "Bình hoa",
+    76: "Kéo",
+    77: "Gấu bông",
+    78: "Máy sấy tóc",
+    79: "Bàn chải đánh răng",
+}
+
+DANGEROUS_IDS = [0, 1, 2, 3, 5, 6, 7, 8, 9,35, 43, 76]
+
+CONF_THRESHOLD = 0.5
+CAPTION_INTERVAL = 20
+AUDIO_INTERVAL = 5.0
+DANGER_AUDIO_INTERVAL = 5.0
+DANGER_DISTANCE = 1 
+COLOR_DANGER = (0, 0, 255)
+COLOR_SAFE = (0, 255, 0)
+
+FONT_PATH = "font.ttf"
+
